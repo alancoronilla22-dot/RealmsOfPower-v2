@@ -1,0 +1,13 @@
+# Existing players and stats are preserved when replacing the JAR.
+charge-per-hit: 20
+visuals:
+  enabled: true
+  active-points: 6
+  ultimate-points: 10
+resource-pack:
+  # Direct HTTPS ZIP link and SHA-1. Leave blank to disable prompts.
+  url: ''
+  sha1: ''
+players: {}
+stats: {}
+tokens: {}

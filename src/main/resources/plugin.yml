@@ -1,0 +1,23 @@
+name: RealmsOfPower
+version: 2.0.0
+main: com.realms.power.RealmsOfPower
+api-version: '1.20'
+description: Soul Weapons, classes and one-use switch tokens for Paper 1.20.1
+commands:
+  weapon:
+    description: Select or view your Soul Weapon
+    usage: /weapon [info|change|stats|recover]
+    aliases: [weapons]
+  class:
+    description: Select or view your class
+    usage: /class [info|change|skill]
+  abilities:
+    description: View Soul Weapon controls
+    usage: /abilities
+  rop:
+    description: RealmsOfPower admin commands
+    usage: /rop admin token <player> <weapon|class>
+    permission: realms.admin
+permissions:
+  realms.admin:
+    default: op
