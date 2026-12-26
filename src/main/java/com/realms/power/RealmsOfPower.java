@@ -562,7 +562,7 @@ public final class RealmsOfPower extends JavaPlugin implements Listener, Command
     }
 
     private void passiveParticle(Particle particle, Location at, int count, double x, double y, double z, double speed) {
-        if (getConfig().getBoolean("visuals.enabled",true)) at.getWorld().spawnParticle(particle,count,x,y,z,speed);
+        if (getConfig().getBoolean("visuals.enabled",true)) at.getWorld().spawnParticle(particle,at,count,x,y,z,speed);
     }
 
     private void animate(Player p, WeaponType type, int mode) {
@@ -778,7 +778,7 @@ public final class RealmsOfPower extends JavaPlugin implements Listener, Command
                 if(!p.isOnline() || p.getOpenInventory().getTopInventory().getHolder()!=h) return;
                 commitChoice(p,h.choice,h.pending); p.closeInventory();
             });
-            else if(slot==15) Bukkit.getScheduler().runTask(this,p::closeInventory);
+            else if(slot==15) Bukkit.getScheduler().runTask(this, () -> p.closeInventory());
             return;
         }
         String selected=null;
